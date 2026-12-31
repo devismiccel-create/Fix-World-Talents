@@ -8,18 +8,17 @@ import {
   signInAnonymously
 } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js";
 
-import {
-  getFirestore
-} from "https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
+import { getFirestore } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAB4ve8l9hgLCwOmOybejGfxu5Yzz4qey0",
-  authDomain: "wanderer-s-talent.firebaseapp.com",
-  projectId: "wanderer-s-talent",
-  storageBucket: "wanderer-s-talent.firebasestorage.app",
-  messagingSenderId: "775074304068",
-  appId: "1:775074304068:web:67f8c91dbfb0a888352c11",
-  measurementId: "G-1QJC974620"
+  apiKey: "AIzaSyAWcE3GivdITCEsv8QtKweGzgj3PJ9T3fg",
+  authDomain: "smart-wanderer-d4aec.firebaseapp.com",
+  databaseURL: "https://smart-wanderer-d4aec-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "smart-wanderer-d4aec",
+  storageBucket: "smart-wanderer-d4aec.firebasestorage.app",
+  messagingSenderId: "152459421312",
+  appId: "1:152459421312:web:0de0600ccce9a86c92e865",
+  measurementId: "G-N80BXBRKW4"
 };
 
 const firebaseConfigured = true;
