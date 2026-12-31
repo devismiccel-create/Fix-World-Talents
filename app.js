@@ -50,3 +50,13 @@ $('profileName').textContent=name;$('profileFlag').textContent=selectedFlag;show
 ['birthDay','birthMonth','birthYear'].forEach(id=>$(id).addEventListener('change',validateProfile));
 function toast(msg){const t=$('toast');t.textContent=msg;t.classList.remove('hidden');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.add('hidden'),3200)}
 window.chooseLogin=chooseLogin;window.checkTerms=checkTerms;window.updateContinue=updateContinue;window.cancelTerms=cancelTerms;window.acceptTerms=acceptTerms;window.checkNickname=checkNickname;window.saveProfile=saveProfile;window.toast=toast;
+
+
+// WORLD OF TALENT - SPLASH SCREEN
+const splashScreen = document.getElementById("splashScreen");
+
+if (splashScreen) {
+  setTimeout(() => {
+    splashScreen.classList.add("hide");
+  }, 3500);
+}
