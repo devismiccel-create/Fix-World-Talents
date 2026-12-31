@@ -46,3 +46,105 @@ h2{font-size:22px;margin:0 0 7px}.sub{color:var(--muted);font-size:13px;line-hei
 .secondary{height:48px;border-radius:14px;background:#ffffff18;border:1px solid #ffffff25}
 .toast{position:fixed;z-index:9;left:50%;bottom:22px;transform:translateX(-50%);background:#111a36;border:1px solid #ffffff30;padding:12px 17px;border-radius:14px;box-shadow:0 8px 30px #0008;font-size:12px;max-width:90%;text-align:center}
 @media(max-width:390px){.panel{padding:18px}.flag-grid{grid-template-columns:repeat(5,1fr)}.hero:after{right:8px;font-size:82px}.hero h2{max-width:75%}}
+
+
+/* WORLD OF TALENT - OPENING SCREEN */
+
+#splashScreen {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at center, #0759c9 0%, #071638 65%, #030817 100%);
+  overflow: hidden;
+  opacity: 1;
+  transition: opacity 1s ease, visibility 1s ease;
+}
+
+.splash-content {
+  width: 90%;
+  max-width: 430px;
+  text-align: center;
+  animation: splashZoom 1.2s ease both;
+}
+
+.splash-content img {
+  width: 100%;
+  max-width: 340px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 25px rgba(0, 180, 255, 0.65));
+  animation: logoFloat 2s ease-in-out infinite;
+}
+
+.splash-content h2 {
+  color: white;
+  font-size: 27px;
+  font-weight: 900;
+  margin: 12px 0 5px;
+  text-shadow: 0 0 15px #168cff;
+}
+
+.splash-content p {
+  color: #b9dcff;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.loading-track {
+  width: 80%;
+  height: 9px;
+  background: #172c50;
+  border: 1px solid #64caff;
+  border-radius: 20px;
+  margin: 28px auto 12px;
+  overflow: hidden;
+}
+
+#loadingBar {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #00c8ff, #ffe34d);
+  border-radius: 20px;
+  animation: loadingProgress 3s ease forwards;
+}
+
+.splash-content span {
+  color: white;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+#splashScreen.hide {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+@keyframes splashZoom {
+  from {
+    opacity: 0;
+    transform: scale(0.75);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes logoFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes loadingProgress {
+  from { width: 0%; }
+  to { width: 100%; }
+}
