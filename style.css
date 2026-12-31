@@ -276,3 +276,72 @@ h2{font-size:22px;margin:0 0 7px}.sub{color:var(--muted);font-size:13px;line-hei
   from { background-position: 0%; }
   to { background-position: 300%; }
 }
+
+/* GEOMETRIC LIGHT PARTICLES */
+
+.particle-field {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.particle-field i {
+  position: absolute;
+  left: calc(var(--x, 50) * 1%);
+  top: 110%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 12px 3px #48dfff;
+  animation: particleRise var(--duration, 6s) linear infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+.particle-field i:nth-child(1) { --x: 8; --duration: 7s; --delay: -2s; }
+.particle-field i:nth-child(2) { --x: 18; --duration: 9s; --delay: -5s; }
+.particle-field i:nth-child(3) { --x: 28; --duration: 6s; --delay: -1s; }
+.particle-field i:nth-child(4) { --x: 38; --duration: 8s; --delay: -4s; }
+.particle-field i:nth-child(5) { --x: 48; --duration: 7s; --delay: -3s; }
+.particle-field i:nth-child(6) { --x: 58; --duration: 10s; --delay: -6s; }
+.particle-field i:nth-child(7) { --x: 68; --duration: 6s; --delay: -2s; }
+.particle-field i:nth-child(8) { --x: 78; --duration: 9s; --delay: -7s; }
+.particle-field i:nth-child(9) { --x: 88; --duration: 8s; --delay: -3s; }
+.particle-field i:nth-child(10) { --x: 95; --duration: 7s; --delay: -5s; }
+.particle-field i:nth-child(11) { --x: 13; --duration: 11s; --delay: -8s; }
+.particle-field i:nth-child(12) { --x: 33; --duration: 9s; --delay: -6s; }
+.particle-field i:nth-child(13) { --x: 63; --duration: 8s; --delay: -4s; }
+.particle-field i:nth-child(14) { --x: 73; --duration: 10s; --delay: -7s; }
+.particle-field i:nth-child(15) { --x: 83; --duration: 7s; --delay: -1s; }
+.particle-field i:nth-child(16) { --x: 43; --duration: 12s; --delay: -9s; }
+
+.particle-field i:nth-child(3n) {
+  width: 5px;
+  height: 5px;
+  background: #ffe58a;
+  box-shadow: 0 0 14px 3px #ffb52e;
+}
+
+.particle-field i:nth-child(4n) {
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  transform: rotate(45deg);
+  background: #ff8ee8;
+  box-shadow: 0 0 14px #ff5fcf;
+}
+
+@keyframes particleRise {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  15% { opacity: .9; }
+  85% { opacity: .8; }
+  100% {
+    transform: translateY(-120vh) rotate(360deg);
+    opacity: 0;
+  }
+}
