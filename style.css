@@ -58,6 +58,10 @@ h2{font-size:22px;margin:0 0 7px}.sub{color:var(--muted);font-size:13px;line-hei
   align-items: center;
   justify-content: center;
   background:
+    radial-gradient(ellipse at 50% 45%, #54eaff 0%, transparent 48%),
+    radial-gradient(circle at 15% 20%, #00aaff 0%, transparent 40%),
+    radial-gradient(circle at 85% 75%, #35cfff 0%, transparent 42%),
+    linear-gradient(145deg, #063bff, #087dff, #00c9ff, #0755e9);
     radial-gradient(circle at center, #0759c9 0%, #071638 65%, #030817 100%);
   overflow: hidden;
   opacity: 1;
